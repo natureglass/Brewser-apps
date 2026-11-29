@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T12:40:12Z",
+  "generated": "2026-11-29T12:39:44Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -43,13 +43,13 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.dusk": {
-      "downloads": 37,
+      "downloads": 38,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
     },
     "com.natureglass.fluiddynamics": {
-      "downloads": 68,
+      "downloads": 69,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -61,7 +61,7 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 323,
+      "downloads": 328,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -84,7 +84,7 @@
       "ratingCount": 0
     },
     "com.natureglass.jellyfinclient": {
-      "downloads": 87,
+      "downloads": 90,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -101,7 +101,7 @@
       "ratingCount": 0
     },
     "com.natureglass.midisurface": {
-      "downloads": 41,
+      "downloads": 42,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -128,7 +128,7 @@
       "ratingCount": 0
     },
     "com.natureglass.sensorsplayground": {
-      "downloads": 51,
+      "downloads": 52,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
