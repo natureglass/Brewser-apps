@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:43:18Z",
+  "generated": "2026-12-01T12:40:05Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -19,7 +19,7 @@
       "ratingCount": 0
     },
     "com.natureglass.artistemultiplayerpaint": {
-      "downloads": 74,
+      "downloads": 77,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -43,7 +43,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.dusk": {
-      "downloads": 38,
+      "downloads": 39,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -61,19 +61,19 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 332,
+      "downloads": 335,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
     },
     "com.natureglass.fsrlab": {
-      "downloads": 44,
+      "downloads": 46,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
     },
     "com.natureglass.gravityballs": {
-      "downloads": 20,
+      "downloads": 21,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -101,13 +101,13 @@
       "ratingCount": 0
     },
     "com.natureglass.midisurface": {
-      "downloads": 42,
+      "downloads": 43,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
     },
     "com.natureglass.neuralnetworks": {
-      "downloads": 23,
+      "downloads": 24,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -118,17 +118,17 @@
       "ratingCount": 0
     },
     "com.natureglass.nxjswebgl2test": {
-      "downloads": 9,
+      "downloads": 10,
       "ratingAvg": 0,
       "ratingCount": 0
     },
     "com.natureglass.savedemo": {
-      "downloads": 1,
+      "downloads": 2,
       "ratingAvg": 0,
       "ratingCount": 0
     },
     "com.natureglass.sensorsplayground": {
-      "downloads": 55,
+      "downloads": 58,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -140,7 +140,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.speedtest": {
-      "downloads": 58,
+      "downloads": 59,
       "ratingAvg": 0,
       "ratingCount": 0
     },
@@ -172,7 +172,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.threejsloadercollada": {
-      "downloads": 13,
+      "downloads": 14,
       "ratingAvg": 0,
       "ratingCount": 0
     },
