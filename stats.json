@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T12:40:05Z",
+  "generated": "2026-12-02T12:39:54Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -14,12 +14,12 @@
       "ratingScore": 4.2338
     },
     "com.natureglass.aether": {
-      "downloads": 19,
+      "downloads": 20,
       "ratingAvg": 0,
       "ratingCount": 0
     },
     "com.natureglass.artistemultiplayerpaint": {
-      "downloads": 77,
+      "downloads": 79,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -43,13 +43,13 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.dusk": {
-      "downloads": 39,
+      "downloads": 40,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
     },
     "com.natureglass.fluiddynamics": {
-      "downloads": 69,
+      "downloads": 70,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -61,7 +61,7 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 335,
+      "downloads": 343,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -90,7 +90,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.matrixstudio": {
-      "downloads": 30,
+      "downloads": 31,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -101,7 +101,7 @@
       "ratingCount": 0
     },
     "com.natureglass.midisurface": {
-      "downloads": 43,
+      "downloads": 44,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -128,7 +128,7 @@
       "ratingCount": 0
     },
     "com.natureglass.sensorsplayground": {
-      "downloads": 58,
+      "downloads": 59,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
