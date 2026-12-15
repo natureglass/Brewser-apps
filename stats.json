@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T12:40:42Z",
+  "generated": "2026-12-15T12:42:41Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -14,12 +14,12 @@
       "ratingScore": 4.2338
     },
     "com.natureglass.aether": {
-      "downloads": 23,
+      "downloads": 24,
       "ratingAvg": 0,
       "ratingCount": 0
     },
     "com.natureglass.artistemultiplayerpaint": {
-      "downloads": 93,
+      "downloads": 94,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -61,7 +61,7 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 380,
+      "downloads": 387,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -84,7 +84,7 @@
       "ratingCount": 0
     },
     "com.natureglass.jellyfinclient": {
-      "downloads": 102,
+      "downloads": 103,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -107,7 +107,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.neuralnetworks": {
-      "downloads": 29,
+      "downloads": 30,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -140,7 +140,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.speedtest": {
-      "downloads": 66,
+      "downloads": 68,
       "ratingAvg": 0,
       "ratingCount": 0
     },
@@ -172,7 +172,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.threejsloadercollada": {
-      "downloads": 15,
+      "downloads": 16,
       "ratingAvg": 0,
       "ratingCount": 0
     },
