@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T12:41:03Z",
+  "generated": "2026-12-17T12:41:21Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -49,7 +49,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.fluiddynamics": {
-      "downloads": 77,
+      "downloads": 78,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -61,7 +61,7 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 390,
+      "downloads": 391,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -84,7 +84,7 @@
       "ratingCount": 0
     },
     "com.natureglass.jellyfinclient": {
-      "downloads": 105,
+      "downloads": 106,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -140,7 +140,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.speedtest": {
-      "downloads": 68,
+      "downloads": 69,
       "ratingAvg": 0,
       "ratingCount": 0
     },
