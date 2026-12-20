@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T12:43:05Z",
+  "generated": "2026-12-20T12:40:06Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -19,7 +19,7 @@
       "ratingCount": 0
     },
     "com.natureglass.artistemultiplayerpaint": {
-      "downloads": 96,
+      "downloads": 98,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -43,7 +43,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.dusk": {
-      "downloads": 46,
+      "downloads": 47,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -61,7 +61,7 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 397,
+      "downloads": 399,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -84,7 +84,7 @@
       "ratingCount": 0
     },
     "com.natureglass.jellyfinclient": {
-      "downloads": 108,
+      "downloads": 110,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -101,13 +101,13 @@
       "ratingCount": 0
     },
     "com.natureglass.midisurface": {
-      "downloads": 48,
+      "downloads": 49,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
     },
     "com.natureglass.neuralnetworks": {
-      "downloads": 31,
+      "downloads": 32,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -134,7 +134,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.spectraplay": {
-      "downloads": 29,
+      "downloads": 30,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -145,7 +145,7 @@
       "ratingCount": 0
     },
     "com.natureglass.speedwatch": {
-      "downloads": 36,
+      "downloads": 37,
       "ratingAvg": 0,
       "ratingCount": 0
     },
@@ -172,7 +172,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.threejsloadercollada": {
-      "downloads": 17,
+      "downloads": 18,
       "ratingAvg": 0,
       "ratingCount": 0
     },
