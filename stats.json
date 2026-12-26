@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:40:16Z",
+  "generated": "2026-12-26T12:40:24Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -61,7 +61,7 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 408,
+      "downloads": 415,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -84,7 +84,7 @@
       "ratingCount": 0
     },
     "com.natureglass.jellyfinclient": {
-      "downloads": 113,
+      "downloads": 114,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
