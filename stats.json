@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T12:40:24Z",
+  "generated": "2026-12-27T12:41:45Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -19,7 +19,7 @@
       "ratingCount": 0
     },
     "com.natureglass.artistemultiplayerpaint": {
-      "downloads": 102,
+      "downloads": 103,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -49,7 +49,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.fluiddynamics": {
-      "downloads": 81,
+      "downloads": 82,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -61,7 +61,7 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 415,
+      "downloads": 417,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -172,7 +172,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.threejsloadercollada": {
-      "downloads": 18,
+      "downloads": 19,
       "ratingAvg": 0,
       "ratingCount": 0
     },
@@ -183,7 +183,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.threejspostprocessingpixelation": {
-      "downloads": 4,
+      "downloads": 5,
       "ratingAvg": 0,
       "ratingCount": 0
     },
