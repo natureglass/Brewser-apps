@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T12:43:36Z",
+  "generated": "2026-12-30T12:41:00Z",
   "stats": {
     "com.civcivyt.turboarena": {
       "downloads": 0,
@@ -43,7 +43,7 @@
       "ratingScore": 4.7727
     },
     "com.natureglass.dusk": {
-      "downloads": 51,
+      "downloads": 52,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -61,7 +61,7 @@
       "ratingScore": 4.6061
     },
     "com.natureglass.freetv": {
-      "downloads": 427,
+      "downloads": 433,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -84,7 +84,7 @@
       "ratingCount": 0
     },
     "com.natureglass.jellyfinclient": {
-      "downloads": 114,
+      "downloads": 116,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -101,7 +101,7 @@
       "ratingCount": 0
     },
     "com.natureglass.midisurface": {
-      "downloads": 52,
+      "downloads": 53,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -128,7 +128,7 @@
       "ratingCount": 0
     },
     "com.natureglass.sensorsplayground": {
-      "downloads": 65,
+      "downloads": 66,
       "ratingAvg": 5,
       "ratingCount": 1,
       "ratingScore": 4.7727
@@ -145,12 +145,12 @@
       "ratingCount": 0
     },
     "com.natureglass.speedwatch": {
-      "downloads": 38,
+      "downloads": 39,
       "ratingAvg": 0,
       "ratingCount": 0
     },
     "com.natureglass.streamcast": {
-      "downloads": 69,
+      "downloads": 71,
       "ratingAvg": 4,
       "ratingCount": 1,
       "ratingScore": 4.6061
